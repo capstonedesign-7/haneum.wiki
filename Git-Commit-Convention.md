@@ -1,4 +1,3 @@
-<h1>Git Commit Convention</h1>
 
 **<h3>형식</h3>**
 
