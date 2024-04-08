@@ -8,4 +8,5 @@
   </ul>
 </details>
 
-* <a href ="https://github.com/capstonedesign-7/haneum/wiki/Git-Commit-Convention">Git commit convention</a>
+*** <a href ="https://github.com/capstonedesign-7/haneum/wiki/Git-Commit-Convention">Git commit convention</a>
+
