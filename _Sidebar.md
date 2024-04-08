@@ -1,1 +1,1 @@
-<h1><a href = "https://github.com/capstonedesign-7/haneum/wiki/Home">Haneum</a></h1>
+<h1><a href = "https://github.com/capstonedesign-7/haneum/wiki">Haneum</a></h1>
