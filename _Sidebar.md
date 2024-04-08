@@ -2,11 +2,10 @@
 
 
 <details>
-  <summary><h2>활동보고서</h2></summary>
+  <summary><h3>활동보고서</h3></summary>
   <ul>
     <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/1주차_프로젝트-활동-보고서">1주차 활동 보고서</a></li>
   </ul>
 </details>
 
-*** <a href ="https://github.com/capstonedesign-7/haneum/wiki/Git-Commit-Convention">Git commit convention</a>
-
+### <a href ="https://github.com/capstonedesign-7/haneum/wiki/Git-Commit-Convention">Git commit convention</a>
