@@ -1,11 +1,11 @@
 
-**<h3>형식</h3>**
+**<h2>형식</h2>**
 
 Commit Type: Subject
 
 ***
 
-**Commit Type**
+**<h3>Commit Type</h3>**
 
 (1) Feat - 기능
 
@@ -25,7 +25,7 @@ Commit Type: Subject
 ***
 
 
-**Subject**
+**<h3>Subject</h3>**
 
 (1) Add - 추가
 
@@ -39,7 +39,7 @@ Commit Type: Subject
 ***
 
 
-**Example**
+**<h3>Example</h3>**
 
 * "Feat: Add language setting" //기능추가
 
