@@ -25,10 +25,10 @@
  이 때 이름에는 항상 3개 이상의 알파벳을 사용한다.
 
 3) 클래스는 첫 단어를 대문자로, 'CamelCaseWord' 방식을 사용한다.
- 클래스의 protected instance attribute는 하나의 밑줄로 시작,
- 클래스의 private instance attribute는 2개의 밑줄로 시작,
- 인스턴스 메서드는 (객체 자신을 가리키기 위해) self 를 사용,
- 클래스 메서드는 (클래스 자신을 가리키기 위해) cls 를 사용한다.
+*  클래스의 protected instance attribute는 하나의 밑줄로 시작,
+*  클래스의 private instance attribute는 2개의 밑줄로 시작,
+*  인스턴스 메서드는 (객체 자신을 가리키기 위해) self 를 사용,
+*  클래스 메서드는 (클래스 자신을 가리키기 위해) cls 를 사용한다.
 
 4) 모듈 상수는 모두 대문자를 사용하고 단어마다 밑줄로 연결하는 ALL_CAPS 방식을 사용한다.
 
