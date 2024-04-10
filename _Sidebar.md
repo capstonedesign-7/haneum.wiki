@@ -9,3 +9,4 @@
 </details>
 
 <h3><a href ="https://github.com/capstonedesign-7/haneum/wiki/Git-Commit-Convention">∎ Git commit convention</a></h3>
+<h3><a href =https://github.com/capstonedesign-7/haneum/wiki/Coding-Convention-:-Python>∎ Coding convention : python</a></h3>
