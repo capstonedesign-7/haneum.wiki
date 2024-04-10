@@ -62,7 +62,7 @@
 
 &emsp;&emsp;all&#95;icon
 
-### ID
+### IDs
 * 형식
 
 &emsp;&emsp;(WHAT)&#95;(WHERE)&#95;(DESCRIPTION)
