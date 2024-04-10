@@ -2,7 +2,7 @@
 
 * public static final(상수) - ALL_CAPS_WITH_UNDERSCORES
 
-* 표준 프레이스 스타일
+* 들여쓰기 및 중괄호
 ```
   if (condition) {
       body();
