@@ -1,1 +1,13 @@
 Welcome to the haneum wiki!
+
+<details>
+  <summary><h3>활동보고서</h3></summary>
+  <ul>
+    <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/1주차_프로젝트-활동-보고서">1주차 활동 보고서</a></li>
+  </ul>
+</details>
+
+<h3><a href ="https://github.com/capstonedesign-7/haneum/wiki/Git-Commit-Convention">∎ Git commit convention</a></h3>
+<h3><a href ="https://github.com/capstonedesign-7/haneum/wiki/Coding-Convention-:-Python">∎ Coding convention : python</a></h3>
+<h3><a href ="https://github.com/capstonedesign-7/haneum/wiki/Coding-Convention-:-java-&-xml">∎ Coding convention : java & xml</a></h3>
+
