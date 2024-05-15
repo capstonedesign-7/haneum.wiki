@@ -7,6 +7,7 @@
     <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/1주차_프로젝트-활동-보고서">1주차 활동 보고서</a></li>
     <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/2주차_프로젝트-활동-보고서">2주차 활동 보고서</a></li>
     <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/3주차_프로젝트-활동-보고서">3주차 활동 보고서</a></li>
+    <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/4주차_프로젝트-활동-보고서">4주차 활동 보고서</a></li>
   </ul>
 </details>
 
