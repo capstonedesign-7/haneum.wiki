@@ -8,6 +8,7 @@ Welcome to the haneum wiki!
     <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/2주차_프로젝트-활동-보고서">2주차 활동 보고서</a></li>
     <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/3주차_프로젝트-활동-보고서">3주차 활동 보고서</a></li>
     <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/4주차_프로젝트-활동-보고서">4주차 활동 보고서</a></li>
+    <li><a href ="https://github.com/capstonedesign-7/haneum/wiki/5주차_프로젝트-활동-보고서">5주차 활동 보고서</a></li>
   </ul>
 </details>
 
