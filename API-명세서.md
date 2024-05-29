@@ -2,7 +2,7 @@
 ```
 GET
 /texts/{content_idx}
-\#content_idx는 1~20의 integer
+#content_idx는 1~20의 integer
  -Response
 "string"
 ```
@@ -10,7 +10,7 @@ GET
 ```
 GET
 /{roleplay}/goals
-\#roleplay 는 situation1과 situation2 2가지 밖에 없음
+#roleplay 는 situation1과 situation2 2가지 밖에 없음
  -Response
 [
   "string",
@@ -70,13 +70,14 @@ POST
     ]
   }
 }
+
+#words_score는 단어 별 텍스트, 점수, (만약 발음에 문제가 있다면) 발음 에러 타입을 반환한다.
+
+#발음 에러 타입은 타 문서에 있다.
+
+#음성 처리에 실패하는경우 Custom Error Code 420을 일으킨다
+
 ```
-\#words_score는 단어 별 텍스트, 점수, (만약 발음에 문제가 있다면) 발음 에러 타입을 반환한다.
-
-\#발음 에러 타입은 타 문서에 있다.
-
-\#음성 처리에 실패하는경우 Custom Error Code 420을 일으킨다
-
 -----------------------------------------------------------------------------------------------
 ```
 POST
@@ -86,8 +87,8 @@ POST
 	string($binary) audio_file
 	integer content_idx
 	integer language_idx
-	\#lev1은 11~20의 integer를 사용
-	\#language_idx 0은 한국어, 1은 베트남어 평가를 지원한다
+	#lev1은 11~20의 integer를 사용
+	#language_idx 0은 한국어, 1은 베트남어 평가를 지원한다
  -Response:
 {
   "status": "ok",
@@ -118,27 +119,27 @@ POST
   "stt_result": "string",
   "contents_feedback": "string"
 }
+
+# 음성 처리에 실패하는경우 Custom Error Code 420을 일으킨다
+
 ```
-
-\# 음성 처리에 실패하는경우 Custom Error Code 420을 일으킨다
-
 -----------------------------------------------------------------------------------------------
 ```
 POST
 /chat/{roleplay}
-\#roleplay 는 situation1과 situation2 2가지 밖에 없음
+#roleplay 는 situation1과 situation2 2가지 밖에 없음
  -Request body:
     (multipart/form-data):
 	string($binary) audio_file
 	string history_msg
 
-\#history_msg는 슬래시(/)로 대화를 구분한 하나의 string입니다.
+#history_msg는 슬래시(/)로 대화를 구분한 하나의 string입니다.
 
-\#예시) "안녕하세요/안녕하세요. 어디가 아파서 오셨나요?,/목이 아프고 감기 기운이 있는 것 같아요./알겠습니다. 성함과 생년월일을 알려주시겠어요?"
+#예시) "안녕하세요/안녕하세요. 어디가 아파서 오셨나요?,/목이 아프고 감기 기운이 있는 것 같아요./알겠습니다. 성함과 생년월일을 알려주시겠어요?"
 
-\#AI roleplay의 대화는 항상 이용자의 인사로 시작하게 되어있습니다.
+#AI roleplay의 대화는 항상 이용자의 인사로 시작하게 되어있습니다.
 
-\#첫 인사 시 history_msg는 빈 string ("")을 보내주시면 됩니다.
+#첫 인사 시 history_msg는 빈 string ("")을 보내주시면 됩니다.
 
  -Response:
 {
@@ -170,9 +171,9 @@ POST
   "stt_result": "string",
   "ai_response": "string"
 }
-```
 
-\#음성 처리에 실패하는경우 Custom Error Code 420을 일으킨다
+#음성 처리에 실패하는경우 Custom Error Code 420을 일으킨다
+```
 
 -----------------------------------------------------------------------------------------------
 ```
